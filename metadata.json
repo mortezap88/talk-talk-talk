@@ -1,0 +1,6 @@
+{
+  "name": "Decision Router",
+  "description": "Adaptive AI query router powered by Gemini Decision 1, Tavily web search, Gemini 3.5 Flash Lite, and Meta: Muse Ember 1.1 with live routing telemetry.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

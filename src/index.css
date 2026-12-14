@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.markdown-prose p {
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+
+.markdown-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-prose ul,
+.markdown-prose ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.markdown-prose ul {
+  list-style-type: disc;
+}
+
+.markdown-prose ol {
+  list-style-type: decimal;
+}
+
+.markdown-prose li {
+  margin-bottom: 0.25rem;
+  line-height: 1.6;
+}
+
+.markdown-prose pre {
+  margin: 0.75rem 0;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.markdown-prose code {
+  font-size: 0.85em;
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.25rem;
+}
+
+.markdown-prose pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.markdown-prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.markdown-prose h2,
+.markdown-prose h3,
+.markdown-prose h4 {
+  font-weight: 600;
+  margin-top: 1.1rem;
+  margin-bottom: 0.45rem;
+  line-height: 1.35;
+}
+
+.markdown-prose h2 {
+  font-size: 1.125rem;
+}
+
+.markdown-prose h3 {
+  font-size: 1rem;
+}
+
+.markdown-prose hr {
+  margin: 1rem 0;
+  border-top-width: 1px;
+}
+
+.markdown-prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 0.85rem 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  border-width: 1px;
+  border-radius: 0.5rem;
+}
+
+.markdown-prose th,
+.markdown-prose td {
+  border-width: 1px;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.markdown-prose th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
